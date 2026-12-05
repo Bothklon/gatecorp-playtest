@@ -1,0 +1,22 @@
+name: 🐞 Bug report / รายงานบัก
+description: เจออะไรผิดปกติในเกม / Something went wrong in the game
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: เกิดอะไรขึ้น / What happened?
+      description: ทำอะไรอยู่ก่อนหน้า แล้วเห็นอะไร / What were you doing and what did you see?
+    validations:
+      required: true
+  - type: textarea
+    id: info
+    attributes:
+      label: ข้อมูลจากเกม / Auto info
+      description: กด Settings → รายงานบัก → คัดลอก แล้ววางตรงนี้ / Paste from Settings → Report a bug → Copy
+      render: text
+  - type: input
+    id: device
+    attributes:
+      label: อุปกรณ์ / Device
+      placeholder: เช่น iPhone 13 Safari / Windows Chrome
